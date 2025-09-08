@@ -274,11 +274,17 @@
 </div>
 
 <!-- Vídeo do Instagram -->
-<div class="card">
-  <a href="https://www.instagram.com/reel/DOOG4qdgLBa/" target="_blank">
-    <img src="assets/img/instagram-preview.jpg" alt="Instagram Video">
-  </a>
-  <p>Vídeo do Evento no Instagram</p>
+<div class="card" style="width: 350px; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; text-align: center;">
+  <div class="video-wrapper" style="height: 250px; overflow: hidden;"> <!-- Dobrei a altura -->
+    <blockquote class="instagram-media"
+      data-instgrm-captioned
+      data-instgrm-permalink="https://www.instagram.com/reel/DOOG4qdgLBa/"
+      data-instgrm-version="14"
+      style="height: 100%; width: 100%; display: block;">
+    </blockquote>
+  </div>
+  <p style="margin: 10px 0; font-size: 14px;">Vídeo do Evento no Instagram</p> <!-- Legenda agora está fora do wrapper e no final -->
+  <script async src="//www.instagram.com/embed.js"></script>
 </div>
 
   </div>
@@ -308,10 +314,6 @@
 
   <!-- Script externo -->
   <script src="script.js"></script>
-  <!-- Bloco do Instagram -->
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C4xYpX9rXYZ/" data-instgrm-version="14" style="background:#FFF; border:0; margin: 10px auto; max-width:540px; width:100%;"></blockquote>
 
-<!-- Script do Instagram (precisa estar no final do body ou depois do bloco) -->
-<script async src="//www.instagram.com/embed.js"></script>
 </body>
 </html>
