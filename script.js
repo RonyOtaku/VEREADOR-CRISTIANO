@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function () {
   var calendarEl = document.getElementById('calendar');
 
-  if (!calendarEl) return;
+  if (!calendarEl) return; // Sai se não houver calendário na página
 
   // Lista de eventos
   var eventos = [
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
     { title: 'Inauguração', start: '2025-09-30', descricao: 'Inauguração da praça central da cidade.' }
   ];
 
-  // Função para criar a data correta evitando o problema do fuso horário
+  // Função para formatar a data em pt-BR
   function formatarData(evStart) {
     var partes = evStart.split('-');
     var data = new Date(partes[0], partes[1] - 1, partes[2]);
@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // Inicializa o FullCalendar
   var calendar = new FullCalendar.Calendar(calendarEl, {
     initialView: 'dayGridMonth',
-    locale: 'pt-BR',
+    locale: 'pt-br',
     headerToolbar: {
       left: 'prev,next today',
       center: 'title',
@@ -38,7 +38,10 @@ document.addEventListener('DOMContentLoaded', function () {
       info.el.setAttribute('title', info.event.title + '\nData: ' + formatarData(info.event.startStr));
     },
     eventClick: function(info) {
-      window.location.href = 'agenda.html';
+      // Redireciona para agenda.html apenas se não estiver na própria página
+      if (!window.location.href.includes('agenda.html')) {
+        window.location.href = 'agenda.html';
+      }
     },
     datesSet: function(info) {
       atualizarListaEventos(info.start, info.end);
@@ -47,9 +50,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
   calendar.render();
 
+  // Atualiza lista de eventos dinâmica (somente se os elementos existirem)
   function atualizarListaEventos(inicioMes, fimMes) {
     var listaContainer = document.getElementById('eventosLista');
     var listaUl = document.getElementById('listaEventos');
+
+    if (!listaContainer || !listaUl) return; // Sai se os elementos não existirem
 
     listaUl.innerHTML = ''; // limpa a lista
 
@@ -72,4 +78,45 @@ document.addEventListener('DOMContentLoaded', function () {
       listaUl.appendChild(li);
     });
   }
+});
+
+// Carrossel automático
+let currentSlide = 0;
+const slides = document.querySelectorAll(".carousel-slide");
+const totalSlides = slides.length;
+const track = document.querySelector(".carousel-track");
+
+function showSlide(index) {
+  if (index >= totalSlides) currentSlide = 0;
+  else if (index < 0) currentSlide = totalSlides - 1;
+  else currentSlide = index;
+
+  const offset = -currentSlide * 100 / totalSlides;
+  track.style.transform = `translateX(${offset}%)`;
+}
+
+// Botões prev/next
+function moveSlide(n) {
+  showSlide(currentSlide + n);
+}
+
+// Auto slide
+setInterval(() => {
+  showSlide(currentSlide + 1);
+}, 5000); // muda a cada 5s
+
+// Mostrar/esconder botão voltar ao topo
+const btnTopo = document.getElementById("btnTopo");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 200) {
+    btnTopo.style.display = "block";
+  } else {
+    btnTopo.style.display = "none";
+  }
+});
+
+// Ação ao clicar no botão topo
+btnTopo.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });

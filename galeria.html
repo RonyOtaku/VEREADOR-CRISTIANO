@@ -6,14 +6,24 @@
   <title>Vereador - Compromisso com a Cidade</title>
   <link rel="stylesheet" href="style.css">
 
-  <!-- FullCalendar CSS -->
-<link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
-
-<!-- FullCalendar JS (versão global com suporte a locale) -->
-<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
+<!-- Font Awesome para ícones -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <!-- Botão voltar ao topo -->
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Botão WhatsApp -->
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
 <body>
 
   <!-- Header -->
@@ -36,45 +46,151 @@
     <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
   </header>
 
-  <!-- Banner -->
-  <section class="hero">
+   <!-- Banner / Carrossel com slide lateral -->
+<section class="hero-carousel">
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <div class="carousel-slide">
+        <img src="assets/img/banner1.jpg" alt="Banner 1">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner2.jpg" alt="Banner 2">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner3.jpg" alt="Banner 3">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner4.jpg" alt="Banner 4">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner5.jpg" alt="Banner 5">
+      </div>
+    </div>
+
+    <!-- Botões de navegação -->
+    <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+    <a class="next" onclick="moveSlide(1)">&#10095;</a>
+  </div>
+
+  <!-- Texto do banner sobreposto -->
+  <div class="hero-text">
     <h1>Compromisso com a nossa cidade</h1>
     <p>Trabalho, dedicação e transparência para todos.</p>
-  </section>
+  </div>
+</section>
 
   <!-- Galeria -->
 <section id="galeria" class="galeria">
   <h2>Galeria</h2>
   <div class="grid">
+
+    <!-- Foto local -->
     <div class="card">
       <img src="assets/img/evento1.jpg" alt="Evento">
-      <p>Descrição do Evento 1</p>
+      <p>Foto do Evento 1</p>
     </div>
+
+<!-- Vídeo local -->
+<div class="card">
+  <div class="video-wrapper">
+    <video controls>
+      <source src="assets/videos/evento1.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+  </div>
+  <p>Participando de uma pelada com os amigos</p>
+</div>
+
+<!-- Vídeo do YouTube -->
+<div class="card">
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/oweiYtdswrg" 
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen></iframe>
+  </div>
+  <p>Vídeo do Evento no YouTube</p>
+</div>
+
+<!-- Vídeo do Instagram -->
+<div class="card" style="width: 350px; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; text-align: center;">
+  <div class="video-wrapper" style="height: 250px; overflow: hidden;"> <!-- Dobrei a altura -->
+    <blockquote class="instagram-media"
+      data-instgrm-captioned
+      data-instgrm-permalink="https://www.instagram.com/reel/DOOG4qdgLBa/"
+      data-instgrm-version="14"
+      style="height: 100%; width: 100%; display: block;">
+    </blockquote>
+  </div>
+  <p style="margin: 10px 0; font-size: 14px;">Vídeo do Evento no Instagram</p> <!-- Legenda agora está fora do wrapper e no final -->
+  <script async src="//www.instagram.com/embed.js"></script>
+</div>
+
+  </div>
+
+  <!-- Galeria -->
+<section id="galeria" class="galeria">
+  <div class="grid">
+
+    <!-- Foto local -->
     <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
+      <img src="assets/img/evento1.jpg" alt="Evento">
+      <p>Foto do Evento 1</p>
     </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    
-    <!-- Adicione mais cards de imagens conforme necessário -->
+
+<!-- Vídeo local -->
+<div class="card">
+  <div class="video-wrapper">
+    <video controls>
+      <source src="assets/videos/ação de cuidado.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+  </div>
+  <p>Informação sobre a eliminação correta de caramujos</p>
+</div>
+
+<!-- Vídeo local -->
+<div class="card">
+  <div class="video-wrapper">
+    <video controls>
+      <source src="assets/videos/seção ordinária.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+  </div>
+  <p>Informações sobre a seção ordinária: Aração de terras</p>
+</div>
+
+<!-- Vídeo do Instagram -->
+<div class="card" style="width: 350px; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; text-align: center;">
+  <div class="video-wrapper" style="height: 250px; overflow: hidden;"> <!-- Dobrei a altura -->
+    <blockquote class="instagram-media"
+      data-instgrm-captioned
+      data-instgrm-permalink="https://www.instagram.com/reel/DOOG4qdgLBa/"
+      data-instgrm-version="14"
+      style="height: 100%; width: 100%; display: block;">
+    </blockquote>
+  </div>
+  <p style="margin: 10px 0; font-size: 14px;">Vídeo do Evento no Instagram</p> <!-- Legenda agora está fora do wrapper e no final -->
+  <script async src="//www.instagram.com/embed.js"></script>
+</div>
+
   </div>
 
   <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
-    <p>Desenvolvido com transparência para a comunidade.</p>
-  </footer>
+<footer>
+  <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+  <p>Desenvolvido com transparência para a comunidade.</p>
+  
+  <!-- Redes sociais -->
+  <div class="social-icons">
+    <a href="https://www.instagram.com/cristianomateus.vereador?igsh=MXczYm5zenBnajByNQ==" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+  </div>
+</footer>
 
   <!-- Script externo -->
   <script src="script.js"></script>

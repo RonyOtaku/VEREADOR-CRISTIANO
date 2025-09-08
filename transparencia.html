@@ -13,7 +13,24 @@
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
 
+<!-- Font Awesome para ícones -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <!-- Botão voltar ao topo -->
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Botão WhatsApp -->
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
 <body>
 
   <!-- Header -->
@@ -36,11 +53,38 @@
     <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
   </header>
 
-  <!-- Banner -->
-  <section class="hero">
+   <!-- Banner / Carrossel com slide lateral -->
+<section class="hero-carousel">
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <div class="carousel-slide">
+        <img src="assets/img/banner1.jpg" alt="Banner 1">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner2.jpg" alt="Banner 2">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner3.jpg" alt="Banner 3">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner4.jpg" alt="Banner 4">
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/img/banner5.jpg" alt="Banner 5">
+      </div>
+    </div>
+
+    <!-- Botões de navegação -->
+    <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+    <a class="next" onclick="moveSlide(1)">&#10095;</a>
+  </div>
+
+  <!-- Texto do banner sobreposto -->
+  <div class="hero-text">
     <h1>Compromisso com a nossa cidade</h1>
     <p>Trabalho, dedicação e transparência para todos.</p>
-  </section>
+  </div>
+</section>
 
   <!-- Transparência -->
 <section id="transparencia" class="transparencia">
@@ -123,10 +167,20 @@
 </script>
 
   <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
-    <p>Desenvolvido com transparência para a comunidade.</p>
-  </footer>
+<footer>
+  <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+  <p>Desenvolvido com transparência para a comunidade.</p>
+  
+  <!-- Redes sociais -->
+  <div class="social-icons">
+    <a href="https://www.instagram.com/cristianomateus.vereador?igsh=MXczYm5zenBnajByNQ==" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+  </div>
+</footer>
 
   <!-- Script externo -->
   <script src="script.js"></script>
