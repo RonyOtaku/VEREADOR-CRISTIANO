@@ -635,3 +635,29 @@ footer {
   padding: 20px;
   margin-top: 50px;
 }
+
+.galeria .card img,
+.galeria .card video,
+.galeria .card iframe {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.card .video-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; /* Mantém proporção 16:9 */
+  height: 0;
+  overflow: hidden;
+}
+
+.card .video-wrapper video,
+.card iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+

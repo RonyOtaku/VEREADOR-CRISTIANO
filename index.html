@@ -6,7 +6,7 @@
   <title>Vereador - Compromisso com a Cidade</title>
   <link rel="stylesheet" href="style.css">
 
-  <<!-- FullCalendar CSS -->
+  <!-- FullCalendar CSS -->
 <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
 
 <!-- FullCalendar JS (versão global com suporte a locale) -->
@@ -243,27 +243,44 @@
 <section id="galeria" class="galeria">
   <h2>Galeria</h2>
   <div class="grid">
+
+    <!-- Foto local -->
     <div class="card">
       <img src="assets/img/evento1.jpg" alt="Evento">
-      <p>Descrição do Evento 1</p>
+      <p>Foto do Evento 1</p>
     </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    <div class="card">
-      <img src="assets/img/evento2.jpg" alt="Evento">
-      <p>Descrição do Evento 2</p>
-    </div>
-    <!-- Adicione mais cards de imagens conforme necessário -->
+
+    <!-- Vídeo local -->
+<!-- Vídeo local -->
+<div class="card">
+  <div class="video-wrapper">
+    <video controls>
+      <source src="assets/videos/evento1.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+  </div>
+  <p>Vídeo do Evento Local</p>
+</div>
+
+<!-- Vídeo do YouTube -->
+<div class="card">
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/oweiYtdswrg" 
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen></iframe>
+  </div>
+  <p>Vídeo do Evento no YouTube</p>
+</div>
+
+<!-- Vídeo do Instagram -->
+<div class="card">
+  <a href="https://www.instagram.com/reel/DOOG4qdgLBa/" target="_blank">
+    <img src="assets/img/instagram-preview.jpg" alt="Instagram Video">
+  </a>
+  <p>Vídeo do Evento no Instagram</p>
+</div>
+
   </div>
 
   <!-- Botão "Veja Mais" da Galeria -->
@@ -291,5 +308,10 @@
 
   <!-- Script externo -->
   <script src="script.js"></script>
+  <!-- Bloco do Instagram -->
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C4xYpX9rXYZ/" data-instgrm-version="14" style="background:#FFF; border:0; margin: 10px auto; max-width:540px; width:100%;"></blockquote>
+
+<!-- Script do Instagram (precisa estar no final do body ou depois do bloco) -->
+<script async src="//www.instagram.com/embed.js"></script>
 </body>
 </html>
