@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereador - Compromisso com a Cidade</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
+
+  <!-- FullCalendar JS (versão global com suporte a locale) -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <!-- Botão voltar ao topo -->
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Botão WhatsApp -->
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo Vereador">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="transparencia.html">Transparência</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
+  </header>
+
+  <!-- Banner / Carrossel com slide lateral -->
+  <section class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="carousel-slide">
+          <img src="assets/img/banner1.jpg" alt="Banner 1">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner2.jpg" alt="Banner 2">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner3.jpg" alt="Banner 3">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner4.jpg" alt="Banner 4">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner5.jpg" alt="Banner 5">
+        </div>
+      </div>
+
+      <!-- Botões de navegação -->
+      <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+      <a class="next" onclick="moveSlide(1)">&#10095;</a>
+    </div>
+
+    <!-- Texto do banner sobreposto -->
+    <div class="hero-text">
+      <h1>Compromisso com a nossa cidade</h1>
+      <p>Trabalho, dedicação e transparência para todos.</p>
+    </div>
+  </section>
+
+  <!-- Notícia Individual -->
+  <section id="noticia-individual" class="noticia-individual">
+    <div class="conteudo">
+      <h1>Cristiano Mateus é reconhecido como Destaque do Ano em Belém no Troféu Manchete de Alagoas</h1>
+      <div class="subtitle">Cerimônia acontece em 29 de novembro de 2025, às 14h — OAB Maceió</div>
+      <div class="meta">
+        <strong>Data:</strong> 29 de novembro de 2025 &nbsp; | &nbsp;
+        <strong>Hora:</strong> 14h &nbsp; | &nbsp;
+        <strong>Local:</strong> OAB Maceió — Av. General Luiz de França Albuquerque, 7100, Jacarecica, Maceió
+      </div>
+
+      <article>
+        <p>O Troféu Manchete de Alagoas consagrou mais um nome relevante da cena política e empresarial local: Cristiano Mateus. Vereador e empresário, Cristiano chega ao reconhecimento público não só por sua atuação na câmara municipal, mas também pelo engajamento em projetos sociais e pela postura de interlocução com a comunidade. A cerimônia, que será realizada na sede da OAB em Maceió, reunirá autoridades, lideranças comunitárias e representantes da imprensa para homenagear os destaques do ano de 2025.</p>
+
+        <p>Ao longo do mandato, Cristiano Mateus tem se destacado pela defesa de pautas voltadas à melhoria da infraestrutura local, incentivo a pequenos negócios e ações voltadas à juventude. Sua trajetória combina experiência no setor privado com um trabalho contínuo em favor de políticas públicas que priorizam emprego, segurança e bem-estar social. Essa combinação de perfis — gestor e representante público — foi um dos fatores citados pela banca organizadora do troféu ao justificar a premiação.</p>
+
+        <p>No discurso de campanha e nos atos públicos, Cristiano ressalta a importância da proximidade com a população: ouvir, planejar e executar. Para muitos moradores, sua presença tem significado atendimento mais ágil às demandas locais e abertura de canais diretos de diálogo com a prefeitura e demais órgãos. Esse vínculo com a comunidade também se reflete em iniciativas de apoio cultural e em parcerias com associações locais.</p>
+
+        <blockquote>
+          "Ser reconhecido é motivo de gratidão. Essa homenagem é fruto do trabalho de uma equipe e do apoio da comunidade. Seguimos firmes no compromisso de servir e construir oportunidades para nossa gente." — Cristiano Mateus
+        </blockquote>
+
+        <p>A premiação do Troféu Manchete funciona como vitrine para projetos e nomes que atuam em diferentes frentes. Além da entrega do troféu, o evento promoverá um espaço para diálogo entre lideranças, possibilitando a troca de experiências e a construção de novas parcerias em prol do desenvolvimento regional. Para Cristiano, o troféu representa também um estímulo para ampliar iniciativas que tragam resultados concretos para bairros e microempresários da região.</p>
+
+        <p>Convidamos a comunidade a acompanhar a cerimônia e as homenagens. Acompanhe as redes oficiais da organização e os perfis relacionados para fotos, vídeos e relatos ao vivo. A presença do público e a divulgação nas redes sociais têm papel essencial para dar transparência e visibilidade às ações premiadas.</p>
+      </article>
+
+      <!-- Imagem abaixo do texto -->
+      <div class="foto">
+        <img src="assets/img/noticia1.jpg" alt="Vereador">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+    <p>Desenvolvido com transparência para a comunidade.</p>
+    
+    <!-- Redes sociais -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/cristianomateus.vereador?igsh=MXczYm5zenBnajByNQ==" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Script externo -->
+  <script src="script.js"></script>
+</body>
+</html>

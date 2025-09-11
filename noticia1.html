@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereador - Compromisso com a Cidade</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
+
+  <!-- FullCalendar JS (versão global com suporte a locale) -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <!-- Botão voltar ao topo -->
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Botão WhatsApp -->
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo Vereador">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="transparencia.html">Transparência</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
+  </header>
+
+  <!-- Banner / Carrossel com slide lateral -->
+  <section class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="carousel-slide">
+          <img src="assets/img/banner1.jpg" alt="Banner 1">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner2.jpg" alt="Banner 2">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner3.jpg" alt="Banner 3">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner4.jpg" alt="Banner 4">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/img/banner5.jpg" alt="Banner 5">
+        </div>
+      </div>
+
+      <!-- Botões de navegação -->
+      <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+      <a class="next" onclick="moveSlide(1)">&#10095;</a>
+    </div>
+
+    <!-- Texto do banner sobreposto -->
+    <div class="hero-text">
+      <h1>Compromisso com a nossa cidade</h1>
+      <p>Trabalho, dedicação e transparência para todos.</p>
+    </div>
+  </section>
+
+  <!-- Notícia Individual -->
+  <section id="noticia-individual" class="noticia-individual">
+    <div class="conteudo">
+      <h1>Cristiano Mateus é reconhecido como Destaque do Ano em Belém no Troféu Manchete de Alagoas</h1>
+      <div class="subtitle">Cerimônia acontece em 29 de novembro de 2025, às 14h — OAB Maceió</div>
+      <div class="meta">
+  <strong>Evento:</strong> Prêmio Notável Alagoano 2025 &nbsp; | &nbsp;
+  <strong>Categoria:</strong> Vereador & Compromisso Social &nbsp; | &nbsp;
+  <strong>Município:</strong> Belém
+</div>
+
+<article>
+  <p>O ano de 2025 marca mais uma conquista importante para a trajetória de <strong>Cristiano Mateus</strong>. Reconhecido pelo seu trabalho como vereador no município de Belém, ele recebeu o <strong>Prêmio Notável Alagoano</strong>, na categoria <em>Vereador & Compromisso Social</em>, consolidando-se como uma das principais lideranças políticas e comunitárias do estado.</p>
+
+  <p>O <strong>Prêmio Notável Alagoano</strong> é uma iniciativa que valoriza personalidades que se destacam em diversas áreas, pela dedicação ao desenvolvimento social, cultural e econômico de Alagoas. A edição de 2025 reuniu autoridades, empreendedores, artistas e lideranças locais em uma celebração marcada pela valorização do talento e do compromisso com a sociedade.</p>
+
+  <p>Para Cristiano Mateus, a honraria representa não apenas o reconhecimento de sua atuação parlamentar, mas também o fortalecimento de sua missão em servir à comunidade. Seu trabalho tem sido pautado na proximidade com a população, em ações que buscam melhorias concretas para o município de Belém, com foco em projetos sociais, apoio à juventude e incentivo ao desenvolvimento local.</p>
+
+  <blockquote>
+    “Este prêmio não é apenas meu, mas de toda a comunidade que acredita em nosso trabalho e caminha junto nessa missão de transformar vidas. É um estímulo para continuar lutando por um futuro melhor para Belém e para Alagoas.” — Cristiano Mateus
+  </blockquote>
+
+  <p>Com mais este reconhecimento, Cristiano reafirma sua posição como uma liderança comprometida com o bem-estar social, levando o nome de Belém para além das fronteiras do município e mostrando a força de um mandato construído com participação popular e dedicação.</p>
+</article>
+
+      <!-- Imagem abaixo do texto -->
+      <div class="foto">
+        <img src="assets/img/noticia1.jpg" alt="Vereador">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+    <p>Desenvolvido com transparência para a comunidade.</p>
+    
+    <!-- Redes sociais -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/cristianomateus.vereador?igsh=MXczYm5zenBnajByNQ==" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Script externo -->
+  <script src="script.js"></script>
+</body>
+</html>
