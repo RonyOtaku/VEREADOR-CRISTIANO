@@ -665,7 +665,7 @@ footer {
 .hero-carousel {
   position: relative;
   width: 100%;
-  height: 450px; /* ajuste conforme o tamanho do seu banner atual */
+  height: 775px; /* ajuste conforme o tamanho do seu banner atual */
   overflow: hidden;
   margin-top: -40px;
 }
@@ -816,3 +816,87 @@ footer .social-icons a:hover {
   transform: scale(1.1);
 }
 
+.relatorios {
+  margin-top: 30px;
+  max-width: 600px;
+}
+
+.relatorios h3 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+}
+
+.relatorios details {
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.relatorios details[open] {
+  border-color: #2196F3;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.relatorios summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #444;
+  background: linear-gradient(to right, #f9f9f9, #f1f1f1);
+  list-style: none;
+  transition: background 0.3s ease;
+}
+
+.relatorios summary:hover {
+  background: #eaf3ff;
+  color: #2196F3;
+}
+
+.relatorios summary::-webkit-details-marker {
+  display: none;
+}
+
+.relatorios summary i {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+  color: #777;
+}
+
+.relatorios details[open] summary i {
+  transform: rotate(180deg);
+  color: #2196F3;
+}
+
+.relatorios .relatorio-lista {
+  list-style: none;
+  padding: 10px 20px 15px 20px;
+  margin: 0;
+}
+
+.relatorios .relatorio-lista li {
+  margin: 8px 0;
+}
+
+.relatorios .relatorio-lista a {
+  text-decoration: none;
+  color: #2196F3;
+  font-weight: 500;
+  display: inline-block;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.relatorios .relatorio-lista a:hover {
+  color: #1769aa;
+  transform: translateX(4px);
+}
