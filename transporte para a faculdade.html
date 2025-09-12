@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereador Cristiano - transporte para a Faculdade</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
+
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo Vereador">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="transparencia.html">Transparência</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
+  </header>
+
+  <!-- Banner -->
+  <section class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="carousel-slide"><img src="assets/img/banner1.jpg" alt="Banner 1"></div>
+        <div class="carousel-slide"><img src="assets/img/banner2.jpg" alt="Banner 2"></div>
+        <div class="carousel-slide"><img src="assets/img/banner3.jpg" alt="Banner 3"></div>
+        <div class="carousel-slide"><img src="assets/img/banner4.jpg" alt="Banner 4"></div>
+        <div class="carousel-slide"><img src="assets/img/banner5.jpg" alt="Banner 5"></div>
+      </div>
+      <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+      <a class="next" onclick="moveSlide(1)">&#10095;</a>
+    </div>
+    <div class="hero-text">
+      <h1>Compromisso com a nossa cidade</h1>
+      <p>Trabalho, dedicação e transparência para todos.</p>
+    </div>
+  </section>
+
+  <!-- Projetos do Vereador -->
+  <section id="projetos" class="noticia-individual">
+    <div class="conteudo">
+      <h1>Projetos em Destaque</h1>
+
+      <!-- Projeto 1 -->
+      <div class="projeto">
+        <div class="projeto">
+  <h2>Projeto: Melhoria do Transporte Universitário</h2>
+  <div class="meta">
+    <strong>Data:</strong> 27 de março de 2025 &nbsp; | &nbsp;
+    <strong>Categoria:</strong> Educação & Transporte Público &nbsp; | &nbsp;
+    <strong>Status:</strong> Indicação protocolada
+  </div>
+
+  <article>
+    <p><strong>INDICAÇÃO PARLAMENTAR N° 004/2025</strong></p>
+    
+    <p>O vereador <strong>José Cristiano dos Santos</strong> subscreve a presente indicação e, no uso de suas funções legislativas, bem como auxiliares no que diz respeito à administração e fiscalização do Município de Belém/AL, consoante disposição do artigo 2º do Regimento Interno de Belém/AL, vem respeitosamente dirigir-se à Mesa Diretora, ad referundum do plenário, para que seja encaminhado ofício ao Exmo. Sr. Prefeito Municipal, indicando a necessidade de providências urgentes quanto ao <strong>transporte público destinado aos universitários do município</strong>.</p>
+
+    <h3>DA JUSTIFICATIVA</h3>
+    <p>A educação superior é um direito fundamental e uma ferramenta essencial para o desenvolvimento da juventude e do município. No entanto, a falta de um transporte adequado tem dificultado o acesso dos estudantes às universidades, comprometendo sua formação acadêmica e suas oportunidades no mercado de trabalho.</p>
+
+    <p>Atualmente, muitos universitários enfrentam dificuldades para se deslocar até suas instituições de ensino, seja pela inexistência de um transporte público regular e acessível ou pela precariedade dos serviços disponíveis. Tal situação gera não apenas transtornos financeiros para as famílias, que precisam arcar com custos elevados de transporte particular, mas também desestímulo e evasão escolar.</p>
+
+    <p>Diante disso, destacam-se os seguintes pontos que justificam a necessidade da implementação ou melhoria do transporte universitário:</p>
+    <ol>
+      <li><strong>Garantia do direito à educação:</strong> O acesso ao transporte público gratuito ou subsidiado facilita a permanência dos estudantes nas universidades, garantindo o direito à educação e evitando a evasão por dificuldades logísticas.</li>
+      <li><strong>Redução de custos para as famílias:</strong> A ausência de transporte público específico obriga os estudantes a arcarem com despesas elevadas para se deslocarem até as instituições, onerando suas famílias e dificultando sua permanência no ensino superior.</li>
+      <li><strong>Segurança e bem-estar dos estudantes:</strong> Muitos universitários precisam recorrer a meios de transporte inseguros, especialmente em horários noturnos. Um serviço regular e bem estruturado garantirá mais segurança e conforto aos estudantes.</li>
+      <li><strong>Incentivo ao desenvolvimento do município:</strong> A qualificação profissional da juventude é um dos pilares do desenvolvimento local. Investir no transporte universitário é contribuir para a formação de profissionais capacitados que poderão futuramente atuar no município.</li>
+    </ol>
+
+    <p>Reitero a importância dessa solicitação e coloco-me à disposição para quaisquer esclarecimentos ou informações adicionais. Agradeço a atenção e colaboração.</p>
+
+    <blockquote>
+      “Sendo o que tinha para o momento, reitero votos de estima e apreço. Atenciosamente, José Cristiano dos Santos — Vereador – PSB, Belém/AL”
+    </blockquote>
+  </article>
+
+  <!-- Botão de download do PDF -->
+  <a href="assets/pdf/Projeto Melhoria do Transporte Universitario.pdf" download class="btn-download">
+    <i class="fas fa-file-pdf"></i> Baixar Projeto em PDF
+  </a>
+        <div class="foto">
+          <img src="assets/img/projeto1.jpg" alt="Projeto Esporte para Todos">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+    <p>Desenvolvido com transparência para a comunidade.</p>
+    <div class="social-icons">
+      <a href="https://www.instagram.com/cristianomateus.vereador" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
