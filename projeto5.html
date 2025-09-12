@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereador - Compromisso com a Cidade</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
+
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo Vereador">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="transparencia.html">Transparência</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
+  </header>
+
+  <!-- Banner -->
+  <section class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="carousel-slide"><img src="assets/img/banner1.jpg" alt="Banner 1"></div>
+        <div class="carousel-slide"><img src="assets/img/banner2.jpg" alt="Banner 2"></div>
+        <div class="carousel-slide"><img src="assets/img/banner3.jpg" alt="Banner 3"></div>
+        <div class="carousel-slide"><img src="assets/img/banner4.jpg" alt="Banner 4"></div>
+        <div class="carousel-slide"><img src="assets/img/banner5.jpg" alt="Banner 5"></div>
+      </div>
+      <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+      <a class="next" onclick="moveSlide(1)">&#10095;</a>
+    </div>
+    <div class="hero-text">
+      <h1>Compromisso com a nossa cidade</h1>
+      <p>Trabalho, dedicação e transparência para todos.</p>
+    </div>
+  </section>
+
+  <!-- Projetos do Vereador -->
+  <section id="projetos" class="noticia-individual">
+    <div class="conteudo">
+      <h1>Projetos em Destaque</h1>
+
+      <!-- Projeto 1 -->
+      <div class="projeto">
+        <h2>Projeto: Troca de Lâmpadas</h2>
+  <div class="meta">
+    <strong>Data:</strong> 28 de setembro de 2025 &nbsp; | &nbsp;
+    <strong>Categoria:</strong> Infraestrutura & Iluminação Pública &nbsp; | &nbsp;
+    <strong>Status:</strong> Indicação protocolada
+  </div>
+
+  <article>
+    <p>O vereador <strong>Cristiano Mateus</strong> apresentou à Câmara Municipal um projeto de indicação para a <strong>troca de lâmpadas queimadas e antigas</strong> na rede de iluminação pública da cidade. A iniciativa tem como objetivo proporcionar mais segurança, melhorar a visibilidade noturna e garantir bem-estar à população.</p>
+
+    <p>A proposta prevê a substituição de lâmpadas ineficientes por modelos mais modernos e econômicos, como as de tecnologia LED, que oferecem maior durabilidade e menor custo de manutenção. A ação também busca reduzir o consumo de energia elétrica e contribuir com a sustentabilidade ambiental.</p>
+
+    <p>Com ruas e praças mais bem iluminadas, a expectativa é diminuir índices de criminalidade, facilitar a mobilidade urbana durante a noite e valorizar os espaços públicos. A medida representa um investimento direto na qualidade de vida e na segurança da comunidade.</p>
+
+    <blockquote>
+      “Iluminar bem nossas ruas é iluminar também o caminho da nossa população. A troca de lâmpadas é uma ação simples, mas que traz grandes benefícios para todos.” — Cristiano Mateus
+    </blockquote>
+  </article>
+        <div class="foto">
+          <img src="assets/img/projeto1.jpg" alt="Projeto Esporte para Todos">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+    <p>Desenvolvido com transparência para a comunidade.</p>
+    <div class="social-icons">
+      <a href="https://www.instagram.com/cristianomateus.vereador" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

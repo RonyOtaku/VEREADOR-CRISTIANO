@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereador - Compromisso com a Cidade</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
+
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.global.min.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- Botões fixos -->
+<div class="fixed-buttons">
+  <button id="btnTopo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <a href="https://wa.me/558293118614" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo Vereador">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="transparencia.html">Transparência</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="/contato.html" class="btn-header">Fale com o Vereador</a>
+  </header>
+
+  <!-- Banner -->
+  <section class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="carousel-slide"><img src="assets/img/banner1.jpg" alt="Banner 1"></div>
+        <div class="carousel-slide"><img src="assets/img/banner2.jpg" alt="Banner 2"></div>
+        <div class="carousel-slide"><img src="assets/img/banner3.jpg" alt="Banner 3"></div>
+        <div class="carousel-slide"><img src="assets/img/banner4.jpg" alt="Banner 4"></div>
+        <div class="carousel-slide"><img src="assets/img/banner5.jpg" alt="Banner 5"></div>
+      </div>
+      <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+      <a class="next" onclick="moveSlide(1)">&#10095;</a>
+    </div>
+    <div class="hero-text">
+      <h1>Compromisso com a nossa cidade</h1>
+      <p>Trabalho, dedicação e transparência para todos.</p>
+    </div>
+  </section>
+
+  <!-- Projetos do Vereador -->
+  <section id="projetos" class="noticia-individual">
+    <div class="conteudo">
+      <h1>Projetos em Destaque</h1>
+
+      <!-- Projeto 1 -->
+      <div class="projeto">
+        <h2>Projeto: Reajuste de 7% para os Servidores</h2>
+  <div class="meta">
+    <strong>Data:</strong> 20 de setembro de 2025 &nbsp; | &nbsp;
+    <strong>Categoria:</strong> Valorização do Servidor Público &nbsp; | &nbsp;
+    <strong>Status:</strong> Indicação em tramitação
+  </div>
+
+  <article>
+    <p>O vereador <strong>Cristiano Mateus</strong> apresentou à Câmara Municipal um projeto de indicação que propõe o <strong>reajuste salarial de 7%</strong> para todos os servidores públicos municipais. A medida tem como objetivo valorizar o funcionalismo, reconhecer o esforço diário desses profissionais e garantir melhores condições de trabalho e de vida.</p>
+
+    <p>A proposta surge em resposta às reivindicações da categoria e à necessidade de atualização dos vencimentos diante do aumento do custo de vida e da inflação acumulada nos últimos anos. O reajuste pretende assegurar maior equilíbrio financeiro aos servidores e suas famílias, refletindo diretamente na qualidade do serviço público prestado à população.</p>
+
+    <p>O projeto também reforça a importância de investir na valorização do servidor, pois são eles que executam as políticas públicas, mantêm o funcionamento da administração e garantem que os serviços cheguem de forma eficiente ao cidadão.</p>
+
+    <p>Além do impacto positivo na vida dos trabalhadores, o reajuste pode gerar maior motivação, produtividade e comprometimento, fortalecendo o vínculo entre servidores e comunidade.</p>
+
+    <blockquote>
+      “Valorizar o servidor é valorizar o serviço público. Esse reajuste é um reconhecimento ao empenho e dedicação de homens e mulheres que fazem nossa cidade funcionar todos os dias.” — Cristiano Mateus
+    </blockquote>
+  </article>
+        <div class="foto">
+          <img src="assets/img/projeto1.jpg" alt="Projeto Esporte para Todos">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Vereador - Todos os direitos reservados.</p>
+    <p>Desenvolvido com transparência para a comunidade.</p>
+    <div class="social-icons">
+      <a href="https://www.instagram.com/cristianomateus.vereador" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/c/CanalDoVereador" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
